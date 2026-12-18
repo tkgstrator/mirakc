@@ -28,7 +28,7 @@ RUN curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | bash -s - -y
 ENV PATH=/root/.cargo/bin:$PATH
 RUN git clone --recursive https://github.com/kazuki0824/recisdb-rs.git \
     && cd ./recisdb-rs/ \
-    && git reset --hard b6824672c469ba0ea3332d4749e92893c3ff4c2e \
+    && git reset --hard d4dce57e6b1d3aa002d9da57203a915899a2163d \
     && cargo build -F dvb --release \
     && cp -a target/release/recisdb /usr/local/bin
 RUN apt-get -y autoremove build-essential cmake git libpcsclite-dev pkg-config \
